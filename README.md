@@ -388,10 +388,7 @@
 
   
 <div align="center" color="white">
-<img width="256" alt="Postman" src="https://github.com/user-attachments/assets/9621ca57-6622-4dc1-86e9-8a70677550dd" />     <img width="256" height="256" alt="Firebase" src="https://github.com/user-attachments/assets/c9b0b651-13d2-42e5-8b42-6afc9488841e" />
-
-  
-
+<img width="256" height="256" alt="Postman" src="https://github.com/user-attachments/assets/58b5cb50-bbdd-4ada-982f-e0a0cd9f2032" />   <img width="256" height="256" alt="Firebase" src="https://github.com/user-attachments/assets/03249bea-dbd6-4179-9b99-fb83371287ee" />
 </div>
 
 **Инструменты и технологии**
@@ -446,7 +443,8 @@ Google Cloud Platform (GCP) – для управления проектом Fir
 
 - Для того что бы можно было менять тестовые данные для тестирования, внутри коллекции были созданы переменные с данными о культурах, полях, посевах, урожае.
 
-<img width="800" alt="variables" src="https://github.com/user-attachments/assets/8e2bc2f2-8fe2-40de-b2d2-237e66a82bc7" />
+<img width="800" alt="variables" src="https://github.com/user-attachments/assets/ea43a088-ebdf-48f6-909f-a6db6c26efd8" />
+
 
 ## Пример тестового сценария
 
@@ -454,11 +452,11 @@ Google Cloud Platform (GCP) – для управления проектом Fir
 
 **Использовалась цепочка зависимостей: ID культуры → используется при создании посева → ID посева → используется при создании урожая → после завершения — удаляются все объекты по порядку.**
 
-<img width="800" alt="test" src="https://github.com/user-attachments/assets/ec30b20d-32d8-40f3-8ff2-3178c7f4190e" /> 
+<img width="800" alt="test" src="https://github.com/user-attachments/assets/496dadad-da70-4316-81a7-63df1b6f5545" />
 
 **Для создания записей был использован метод PATCH, так как при использовании метода POST не возможно было создать запись с указанием собственного id документа в базе данных, что бы с его помощью вывести информацию о записи и удалить её.**
 
-<img width="800" alt="all tst" src="https://github.com/user-attachments/assets/b52c4b98-1c57-446b-b57a-11be292dc159" />
+<img width="800" alt="all tst" src="https://github.com/user-attachments/assets/44d56eb3-8916-4a56-b1e6-1c98f8d28336" />
 
 ## Рассмотрим сценарий создания культуры
 
@@ -476,7 +474,7 @@ Google Cloud Platform (GCP) – для управления проектом Fir
 
 Пример тела запроса (JSON):
 
-<img width="800" alt="body" src="https://github.com/user-attachments/assets/157add0c-4ef6-436e-8254-1c2568a264fe" />
+<img width="800" alt="body" src="https://github.com/user-attachments/assets/5bf994ac-d47e-4d3e-814e-f3ca94f163b2" />
 
 **Здесь в коде данные передаются из ранее созданных переменных для добавления данных.**
 
@@ -496,7 +494,7 @@ Google Cloud Platform (GCP) – для управления проектом Fir
 
 Код проверки:
 
-<img width="673" height="392" alt="cult" src="https://github.com/user-attachments/assets/4ca6d2cd-23c8-44d1-a9e0-951ab007b098" />
+<img width="673" height="392" alt="cult" src="https://github.com/user-attachments/assets/16fe3400-9813-4f6c-8f9a-b6814fb956a3" />
 
 ---
 
@@ -514,11 +512,11 @@ Google Cloud Platform (GCP) – для управления проектом Fir
 
 Код проверки:
 
-<img width="480" height="133" alt="test delete" src="https://github.com/user-attachments/assets/9d09ee1a-13d5-423f-8767-e3102c4a4ce4" />
+<img width="480" height="133" alt="test delete" src="https://github.com/user-attachments/assets/da33824e-f176-4418-8b5c-5537c188b66f" />
 
 ## Результат тест сценария
 
-<img width="1060" height="771" alt="t cult" src="https://github.com/user-attachments/assets/df190fbe-09c2-4a92-825a-ba6f82bb246b" />
+<img width="1060" height="771" alt="t cult" src="https://github.com/user-attachments/assets/33ce5dd9-9f5a-49a7-a893-f122dcb4d47b" />
 
 ## Вывод
 
@@ -530,7 +528,7 @@ Google Cloud Platform (GCP) – для управления проектом Fir
 
   
 <div align="center" color="white">
-<img width="256" alt="icons8-github-256 (1)" src="https://github.com/user-attachments/assets/8eec4ffa-4a0f-4095-aa51-0ab7fdcf3a91" />    <img width="256" alt="Postman" src="https://github.com/user-attachments/assets/9621ca57-6622-4dc1-86e9-8a70677550dd" /> 
+<img width="256" height="256" alt="icons8-github-256" src="https://github.com/user-attachments/assets/aef10238-dca5-449d-b804-0b2a8f2204f3" />   <img width="256" height="256" alt="Postman" src="https://github.com/user-attachments/assets/1674198a-4c65-42c2-b47e-ed230a37d489" />
 </div>
 
 
@@ -567,7 +565,7 @@ Google Cloud Platform (GCP) – для управления проектом Fir
   
 -  Удаление репозитория
 
-<img width="298" height="224" alt="ee" src="https://github.com/user-attachments/assets/7a13bb04-69fe-413d-a282-8107cb35fb8c" />
+<img width="298" height="224" alt="ee" src="https://github.com/user-attachments/assets/ae12cc67-f2e9-4457-b31e-4dc2b7206a19" />
 
 **Особенности:** 
 
@@ -581,7 +579,7 @@ Google Cloud Platform (GCP) – для управления проектом Fir
 
 **Список созданных переменных для работы с API:**
 
-<img width="800" alt="variables" src="https://github.com/user-attachments/assets/431a9384-d448-4591-9daa-77a331980595" />
+<img width="800" alt="variables" src="https://github.com/user-attachments/assets/97d485e3-f4c9-43ae-ba91-45247090328d" />
 
 #
 
@@ -591,7 +589,7 @@ Google Cloud Platform (GCP) – для управления проектом Fir
 
 - Проверить, что запрос прошёл успешно и вернул данные пользователя.
 
-<img width="800" alt="1" src="https://github.com/user-attachments/assets/faa24ffb-6830-4b3e-8fdf-64497a8bfef5" />
+<img width="800" alt="1" src="https://github.com/user-attachments/assets/29831fd3-3367-4bed-a694-c306c54e37ee" />
 
 #
 
@@ -601,11 +599,11 @@ Google Cloud Platform (GCP) – для управления проектом Fir
 
 - Убедиться, что репозиторий создан с правильным именем и параметрами.
 
-<img width="407" height="272" alt="21" src="https://github.com/user-attachments/assets/38a10a32-5192-4dff-97a5-6b0d2415c700" />
+<img width="407" height="272" alt="21" src="https://github.com/user-attachments/assets/404c3e9b-5c33-4001-af48-24de94d8d772" />
 
 **Тело запроса создания репозитория**
 
-<img width="748" height="658" alt="22" src="https://github.com/user-attachments/assets/e313bd06-3dd2-44b9-8b50-761a787f4f07" />
+<img width="748" height="658" alt="22" src="https://github.com/user-attachments/assets/52944fe6-f158-4995-a76a-a7989ba05c8a" />
 
 **Скрипт тестирования выполненного запроса**
 #
@@ -616,7 +614,7 @@ Google Cloud Platform (GCP) – для управления проектом Fir
 
 - Убедиться, что список содержит хотя бы один репозиторий (например, только что созданный).
 
-<img width="792" height="717" alt="3" src="https://github.com/user-attachments/assets/d74766d1-95c9-4563-a24f-9d34e3bf05a0" />
+<img width="792" height="717" alt="3" src="https://github.com/user-attachments/assets/9c87e12f-15ff-497a-a231-9dc2e3652b62" />
 
 **Скрипт тестирования получения репозиториев**
 #
@@ -629,11 +627,11 @@ Issue в GitHub — это задача или проблема, связанн�
 
 - Проверить, что Issue создан с правильным заголовком и телом.
 
-<img width="608" height="265" alt="41" src="https://github.com/user-attachments/assets/87daf12d-647e-4b2c-bd56-1c5e1fe5bb5f" />
+<img width="608" height="265" alt="41" src="https://github.com/user-attachments/assets/753010ec-5b51-4830-9875-c0422c41ecc8" />
 
 **Тело запроса создания Issue**
 
-<img width="829" height="573" alt="42" src="https://github.com/user-attachments/assets/e48bbd84-bbe0-4ad2-8e27-accd84b2750d" />
+<img width="829" height="573" alt="42" src="https://github.com/user-attachments/assets/d0e33c95-aa43-402a-ae95-787340e74d50" />
 
 **Скрипт тестирования создания Issue**
 #
@@ -646,11 +644,11 @@ Issue в GitHub — это задача или проблема, связанн�
 
 - Проверить, что Issue был закрыт и его состояние изменилось.
 
-<img width="729" height="465" alt="51" src="https://github.com/user-attachments/assets/26e504af-0002-4606-b706-5fdd40b22ce1" />
+<img width="729" height="465" alt="51" src="https://github.com/user-attachments/assets/ac958fdf-9eee-4899-b6d0-30d01ccba978" />
 
 **Скрипт тестирования что Issue был обновлен**
 
-<img width="796" height="472" alt="52" src="https://github.com/user-attachments/assets/e18ec875-e405-478a-b6c8-d9d75bfbfba1" />
+<img width="796" height="472" alt="52" src="https://github.com/user-attachments/assets/b1035aeb-8a61-44fc-865a-664c5f4d8ae1" />
 
 **Скрипт тестирования что Issue был закрыт**
 #
@@ -661,11 +659,11 @@ Issue в GitHub — это задача или проблема, связанн�
 
 - Проверить, что репозиторий был успешно удалён (статус 204 — No Content).
 
-<img width="795" height="431" alt="6" src="https://github.com/user-attachments/assets/dad76503-316b-4e14-aef6-a712ce23104b" />
+<img width="795" height="431" alt="6" src="https://github.com/user-attachments/assets/1f761131-7e84-46fd-a1aa-8d8cc7653431" />
 
 ## Результаты тестов
 
-<img width="900" alt="12312" src="https://github.com/user-attachments/assets/25f9ca39-2318-4ae5-832f-59f8e5a23ef4" />
+<img width="900" alt="12312" src="https://github.com/user-attachments/assets/7cca2097-e575-4fed-bf22-63b2eb06651d" />
 
 **Все тесты проходят успешно при корректных настройках:**
 
